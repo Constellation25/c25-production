@@ -10,3 +10,5 @@ build/
 *.log
 *.forensic
 devc_wire_*.bin
+.vercel
+*.bak
