@@ -1,18 +1,13 @@
-# 🌌 Constellation-25 Agent Orchestration System
+# c25-production
 
-A sophisticated multi-agent orchestration platform that coordinates 25 specialized AI agents working in harmony. This system represents the evolution of autonomous agent coordination, enabling seamless GitHub integration, automated deployment pipelines, and intelligent task distribution.
+**Sovereign AIOS Node** • `Constellation25/c25-production` • License: `Apache-2.0`
 
-## Core Systems
-- **Planetary Agent Network**: 25 domain-specific agents (Mercury, Venus, Mars, etc.)
-- **Total Recall**: Forensic-grade conversation and artifact preservation with SHA-256 hashing.
-- **Artifacts Compiler**: Transforms raw AI outputs into production-ready, deployable code.
-- **Autonomous Revenue Engine**: Agents identify opportunities and process payments via Stripe/YesQuid.
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_3_PORTALS_CANVAS` — End-user web portal, interactive canvas & sponsorship UI.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=c25-production&repo=Constellation25/c25-production)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=c25-production&repo=Constellation25/c25-production)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/c25-production_aios.ipynb` | `Dockerfile` | `vercel.json`
 
-## Quick Start
-\`\`\`bash
-git clone https://github.com/Kre8tive-Konceptz/c25-production.git
-cd c25-production
-./deploy-all.sh
-\`\`\`
-
-*Built by CyGeL (@MrGGTP) | Kre8tive Konceptz LTD*
+## Verified Codebase Stack (5 Files)
+`{"HTML": 2}`

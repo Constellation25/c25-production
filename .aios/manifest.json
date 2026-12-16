@@ -1,0 +1,18 @@
+{
+  "service": "c25-production",
+  "repo": "Constellation25/c25-production",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": false,
+  "upstream_repo": null,
+  "original_developer": "Kre8tive Holdings",
+  "vertical_layer": "LAYER_3_PORTALS_CANVAS",
+  "schema_role": "End-user web portal, interactive canvas & sponsorship UI.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=c25-production&repo=Constellation25/c25-production",
+  "system_graph_webview": "https://github.io?node=c25-production&repo=Constellation25/c25-production",
+  "stack": {
+    "HTML": 2
+  },
+  "updated_at": "2026-12-16T12:58:17Z"
+}
